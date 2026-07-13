@@ -1,16 +1,31 @@
-## Hi there 👋
+# ¡Hola! Soy Mateo Brena 👋
 
-<!--
-**MateoBrena/MateoBrena** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy **Desarrollador de Software** y estudiante de la Tecnicatura Universitaria en Programación en la **UTN FRGP**, donde también me desempeño como **Ayudante de Profesor** en Programación I (C++). 
 
-Here are some ideas to get you started:
+Me apasiona resolver problemas mediante el código, diseñar arquitecturas limpias y automatizar procesos para hacer la vida más fácil. Disfruto tanto de meter las manos en el código como de explicar conceptos técnicos complejos de manera sencilla y accesible.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 En lo que estoy trabajando actualmente
+- 🎓 Compartiendo conocimientos y guiando a estudiantes en sus primeros pasos con la lógica y **C++** en la UTN.
+- 🛠️ Desarrollando proyectos web full-stack modernos.
+- 🤖 Explorando a fondo la **Inteligencia Artificial Generativa** y la automatización de flujos de trabajo (*low-code*).
+
+### 🛠️ Tecnologías y Herramientas
+
+- **Lenguajes:** JavaScript, Python, C++, SQL, HTML5, CSS3
+- **Frameworks & Librerías:** React, Next.js
+- **Automatización e IA:** n8n, Power Automate, APIs, Prompt Engineering
+- **Herramientas de Desarrollo:** Git, GitHub, Supabase, Tailwind CSS
+
+### 🌍 Idiomas
+- **Inglés:** C2 (Bilingüe) 🇬🇧
+- **Italiano:** B2 (Avanzado) 🇮🇹
+- **Portugués:** B1 (Intermedio) 🇧🇷
+- **Alemán:** A1 (Básico) 🇩🇪
+
+---
+
+### 📬 ¿Cómo contactarme?
+- **Email:** matubrena@gmail.com
+- **LinkedIn:** [linkedin.com/in/mateo-brena](https://www.linkedin.com/in/mateo-brena/)
