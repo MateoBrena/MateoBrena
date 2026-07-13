@@ -28,7 +28,7 @@ Desarrollo e implementación de una plataforma web full-stack para la administra
 - **Herramientas de Desarrollo:** Git, GitHub
 
 ### 🌍 Idiomas
-- **Inglés:** C2 (Bilingüe) 🇬🇧 | **Italiano:** B2 (Avanzado) 🇮🇹 | **Portugués:** B1 (Intermedio) 🇧🇷 | **Alemán:** A1 (Básico) 🇩🇪
+- **Inglés:** C2 (Certificado EF) 🇬🇧 | **Italiano:** B2 🇮🇹 | **Portugués:** B1 🇧🇷 | **Alemán:** A1 🇩🇪
 
 ---
 
