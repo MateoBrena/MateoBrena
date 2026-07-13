@@ -1,38 +1,34 @@
 # ¡Hola! Soy Mateo Brena 👋
 
-Soy **Desarrollador de Software** y estudiante de la Tecnicatura Universitaria en Programación en la **UTN FRGP**, donde también me desempeño como **Ayudante de Profesor** en Programación I (C++). 
+Soy **Desarrollador de Software** y actualmente me desempeño como **Ayudante de Profesor** en Programación I (C++) en la **UTN FRGP**, donde curso la Tecnicatura Universitaria en Programación. 
 
-Me apasiona resolver problemas mediante el código, diseñar arquitecturas limpias y automatizar procesos para hacer la vida más fácil. Disfruto tanto de meter las manos en el código como de explicar conceptos técnicos complejos de manera sencilla y accesible.
+Me apasiona resolver problemas mediante el código, diseñar arquitecturas limpias y automatizar procesos para hacer la vida más fácil. Disfruto tanto de meter las manos en el desarrollo como de explicar conceptos técnicos complejos de manera sencilla y accesible.
+
+---
+
+### 📂 Proyecto Destacado
+
+#### 🏋️‍♂️ [Sistema de Gestión Integral – La Barra Village (En producción)](https://github.com/MateoBrena/GimnasioLaBarraVillage)
+Desarrollo e implementación de una plataforma web full-stack para la administración, control de accesos y reserva de clases del gimnasio exclusivo de un barrio cerrado.
+- **Métricas:** En producción con **~160 usuarios activos** en sus primeros 10 días de lanzamiento.
+- **Stack Tecnológico:** Next.js (React), Supabase (PostgreSQL) y Vercel (Hosting).
+- **Documentación y Capturas:** Podés ver la arquitectura del software y la galería completa con la interfaz del sistema en el [Repositorio del Proyecto](https://github.com/MateoBrena/GimnasioLaBarraVillage).
 
 ---
 
 ### 🚀 En lo que estoy trabajando actualmente
 - 🎓 Compartiendo conocimientos y guiando a estudiantes en sus primeros pasos con la lógica y **C++** en la UTN.
-- 🛠️ Desarrollando proyectos web full-stack modernos.
 - 🤖 Explorando a fondo la **Inteligencia Artificial Generativa** y la automatización de flujos de trabajo (*low-code*).
-
-### 📂 Proyecto Destacado
-
-#### 🏋️‍♂️ Sistema de Gestión Integral – La Barra Village (En producción)
-Desarrollo e implementación de una plataforma web full-stack para la administración y control de usuarios de un gimnasio real.
-- **Métricas:** En producción con **~165 usuarios activos** en sus primeros 10 días de lanzamiento.
-- **Stack Tecnológico:** Next.js, Supabase (Base de datos y autenticación) y Vercel (Deployment/Hosting).
-- **Desafíos Resueltos:** Modelado de datos relacionales, manejo de estados en tiempo real, flujos de autenticación seguros y optimización de rendimiento para producción.
-
----
 
 ### 🛠️ Tecnologías y Herramientas
 
 - **Lenguajes:** JavaScript, Python, C++, SQL, HTML5, CSS3
-- **Frameworks & Librerías:** React, Next.js
+- **Frameworks, Librerías & Cloud:** React, Next.js, Supabase, Tailwind CSS, Vercel
 - **Automatización e IA:** n8n, Power Automate, APIs, Prompt Engineering
-- **Herramientas de Desarrollo:** Git, GitHub, Supabase, Tailwind CSS
+- **Herramientas de Desarrollo:** Git, GitHub
 
 ### 🌍 Idiomas
-- **Inglés:** C2 (Bilingüe) 🇬🇧
-- **Italiano:** B2 (Avanzado) 🇮🇹
-- **Portugués:** B1 (Intermedio) 🇧🇷
-- **Alemán:** A1 (Básico) 🇩🇪
+- **Inglés:** C2 (Bilingüe) 🇬🇧 | **Italiano:** B2 (Avanzado) 🇮🇹 | **Portugués:** B1 (Intermedio) 🇧🇷 | **Alemán:** A1 (Básico) 🇩🇪
 
 ---
 
