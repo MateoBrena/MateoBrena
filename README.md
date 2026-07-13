@@ -11,6 +11,16 @@ Me apasiona resolver problemas mediante el código, diseñar arquitecturas limpi
 - 🛠️ Desarrollando proyectos web full-stack modernos.
 - 🤖 Explorando a fondo la **Inteligencia Artificial Generativa** y la automatización de flujos de trabajo (*low-code*).
 
+### 📂 Proyecto Destacado
+
+#### 🏋️‍♂️ Sistema de Gestión Integral – La Barra Village (En producción)
+Desarrollo e implementación de una plataforma web full-stack para la administración y control de usuarios de un gimnasio real.
+- **Métricas:** En producción con **~165 usuarios activos** en sus primeros 10 días de lanzamiento.
+- **Stack Tecnológico:** Next.js, Supabase (Base de datos y autenticación) y Vercel (Deployment/Hosting).
+- **Desafíos Resueltos:** Modelado de datos relacionales, manejo de estados en tiempo real, flujos de autenticación seguros y optimización de rendimiento para producción.
+
+---
+
 ### 🛠️ Tecnologías y Herramientas
 
 - **Lenguajes:** JavaScript, Python, C++, SQL, HTML5, CSS3
